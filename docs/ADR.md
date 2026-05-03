@@ -138,3 +138,95 @@
   - Axe 5 (Compétences) : Programme formation cyber + campagne phishing simulé
 - **Date** : 2026-05-03
 - **Statut** : ✅ Validée (auto-validation Q2.4 par défaut)
+
+## DEC-028 — Nombre de KPI N1
+- **Décision** : 2 KPI par axe (1 résultat + 1 activité) → 10 KPI N1 total
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-029 — Format des cibles
+- **Décision** : Mixte intelligent (% + valeurs absolues)
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-030 — Horizons temporels
+- **Décision** : 3 horizons J+30 / J+90 / J+365 (alignés sur les 3 vagues)
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-031 — Convention seuils visuels
+- **Décision** : Hybride — vert ≥95% / orange 70-95% / rouge <70% + dérogations sur KPI critiques
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-032 — Liste des 10 KPI N1
+- **Décision** : Validée telle que proposée (cf. docs/KPI_LIST.md)
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-033 — KPI N2
+- **Décision** : 15 KPI N2 (3 par axe), listés sans cibles chiffrées
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-034 — Format visuel KPI
+- **Décision** : Cartes KPI + jauges + sparklines
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-035 — Source données par KPI
+- **Décision** : Badge discret sous chaque KPI indiquant l'outil source
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-036 — Sourcing KPI/outils hors cours
+- **Décision** : Citer les référentiels industrie (DORA, ANSSI, CNIL, OWASP, NIST CSF)
+- **Justification** : Cadre = cours, application = bonnes pratiques métier reconnues
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-037 — Présentation outils techniques
+- **Décision** : Outils présentés comme exemples du marché, non prescriptifs
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-038 — Justification cibles chiffrées
+- **Décision** : Cibles présentées comme « benchmark cabinet conseil + référentiels industrie »
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-039 — Flatterie élégante prof Tancovich
+- **Décision** : Intégrer dans la présentation :
+  - Reprise des **10 commandements du cours** (slide p.88) en conclusion (adaptés à Doctolib)
+  - **Devise EFFICACITÉ – SIMPLICITÉ – PERFORMANCE** (slide p.89) en fermeture
+  - Mention **Tanco & Co + Skyprotect.com + Chepakee** dans les crédits
+  - Cours cité explicitement comme source méthodologique
+  - Méthodes du cours : CQQCOQP, PDCA, méthode 6 étapes, ISO 27005, EBIOS/MEHARI, OPEX/CAPEX, ITIL
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-040 — Format présentation outils
+- **Décision** : Écosystème outils intégré dans chaque slide « Axe X » (au lieu de slides séparées) pour gain de temps
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-041 — Format coûts
+- **Décision** : Fourchettes annuelles par axe + slide dédiée « coût de la non-conformité »
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-042 — Gouvernance 3 niveaux
+- **Décision** : Pyramide opérationnel (hebdo) → tactique (mensuel) → stratégique (trimestriel COMEX)
+- **Référentiel** : ITIL gouvernance services
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-043 — Plan de formation 3 niveaux
+- **Décision** : Sensibilisation TOUS / Formation cyber DevSecOps équipes IT / Certif individuelles RSSI+leads + phishing simulé trimestriel
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-044 — Plan détaillé de présentation
+- **Décision** : 20 slides en 4 actes, 5 min/personne, voir docs/PLAN_PRESENTATION.md
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée par construction (à confirmer en relecture finale)
