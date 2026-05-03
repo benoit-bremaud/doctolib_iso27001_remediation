@@ -119,10 +119,26 @@
 - **Titre** : « Axe 1 — Sécurité & gestion des risques »
 - **Livrable phare** : Playbook fuite de secrets + rotation Vault
 - **Écosystème outils** (présentés comme exemples du marché, non prescriptif) :
-  - Secret scanning : GitGuardian, TruffleHog
+  - Secret scanning : **GitGuardian** (screenshots intégrés, voir ci-dessous), **TruffleHog** (démo live S11.5)
   - Vault : HashiCorp Vault, AWS Secrets Manager
   - SIEM : Wazuh (cité par le prof, transcript 27/03), Splunk
+- **Visuels intégrés** :
+  - Screenshot GitGuardian — alerte sur token AWS leaké (UI dashboard)
+  - Screenshot GitGuardian — vue détail incident avec remédiation suggérée
 - **Référentiel cité** : Méthodes ANSSI, **EBIOS / MEHARI** (cours p.21)
+- **Transition oral** : « Pour vous montrer ce que ça donne en pratique, on vous fait tourner un secret scanner en direct. »
+
+### Slide 11.5 — 🔴 LIVE — Secret scanning en action (démo)
+- **Format** : pas de slide visuelle classique → bascule sur **terminal plein écran**
+- **Outil** : TruffleHog (installé localement, repo de démo dans `demo/demo-leak-repo/`)
+- **Commande exécutée à l'écran** : `trufflehog git file://./demo-leak-repo --no-update`
+- **Scénario** : repo piégé contenant un faux token AWS commité 4 commits en arrière → détection immédiate, sortie colorée, identification du commit + ligne + secret
+- **Durée cible** : 60-90 sec
+- **Pilote** : P3 (continuité Acte 3)
+- **Backup en cas de crash** : screenshots GitGuardian S11 servent de preuve visuelle. P3 dit « on a vu le résultat, on enchaîne sur l'industrialisation » et passe directement à S12.
+- **Variante Q&A** (DEC-046) : 2e repo `demo/demo-leak-deep/` avec token GCP enfoui dans 5 commits, à activer si question pointue sur la détection de secrets historiques.
+- **Référentiel cité** : OWASP Secrets Management Cheat Sheet, ANSSI guide d'hygiène secrets
+- **Transition sortie** : « Détection en quelques secondes, alerte poussée dans le SIEM. On industrialise ça avec la CI/CD →» → S12
 
 ### Slide 12 — Axe 2 Industrialisation CI/CD (avec écosystème outils)
 - **Titre** : « Axe 2 — Industrialisation CI/CD »
@@ -228,13 +244,15 @@
 
 | Acte | Durée cible | Tolérance |
 |---|---|---|
-| Acte 1 | 4'45 | ± 30 sec |
-| Acte 2 | 4'45 | ± 30 sec |
-| Acte 3 | 5'30 (6 slides) | ± 30 sec |
-| Acte 4 | 5'00 (6 slides) | ± 30 sec |
+| Acte 1 | 4'30 | ± 30 sec |
+| Acte 2 | 4'30 | ± 30 sec |
+| Acte 3 | 6'30 (6 slides + démo S11.5 ~75s) | ± 30 sec |
+| Acte 4 | 4'30 (6 slides) | ± 30 sec |
 | **TOTAL** | **20'00** | **± 1 min** |
 
 Si dépassement : sacrifier slide 14 (axes 4-5) ou slide 16 (drill-down) en priorité.
+
+**Note démo S11.5** : si la démo dépasse 90 sec ou plante, sortie immédiate via screenshots GitGuardian (cf. `demo/SETUP.md` backup).
 
 ---
 

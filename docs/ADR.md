@@ -31,11 +31,29 @@
 - **Date** : 2026-05-03
 - **Statut** : ✅ Stratégie validée
 
-## DEC-009 v2 — Démo live
-- **Décision** : Tentative de démo live ce soir si temps, sinon backup vidéo enregistrée 30s-1min.
-- **Justification** : Démo = points bonus implicites (cf. transcript prof). Backup vidéo = filet de sécurité contre les soucis wifi/projecteur.
+## DEC-009 v3 — Démo live (décision finale)
+- **Décision** : Démo live de secret scanning insérée en **S11.5** (juste après l'axe Sécurité S11), 100% locale via **TruffleHog**, doublée de **screenshots GitGuardian** dans les slides comme filet visuel et preuve écosystème.
+- **Outil principal** : TruffleHog (open source, scan local d'un repo piégé, pas de dépendance réseau).
+- **Outil illustratif** : GitGuardian — screenshots intégrés à S11 pour l'effet UI léché côté COMEX.
+- **Pilote** : P3 (continuité Acte 3, pas de passage de témoin micro/clavier).
+- **Variante Q&A** : drill-down préparé en réserve (token GCP enfoui dans 5 commits) si question pointue sur la détection.
+- **Backup en cas de crash** : screenshots déjà visibles, P3 dit « on a vu le résultat » et enchaîne S12. Aucune rupture narrative.
+- **Justification** : Hybride A+C maximise la surface bonus (démo garantie + variante en réserve), narrativement cohérent (cause-effet immédiat avec l'axe Sécurité), risque crash négligeable grâce au double filet visuel.
+- **Abandonné** : backup vidéo (le commanditaire n'est pas à l'aise avec la production vidéo, et le filet GitGuardian + position S11.5 rendent la vidéo redondante).
 - **Date** : 2026-05-03
-- **Statut** : 🔵 Décision finale en fin de prépa
+- **Statut** : ✅ Validée
+
+## DEC-045 — Outils démo et écosystème secret scanning
+- **Décision** : Couple **GitGuardian (UI screenshots) + TruffleHog (CLI live)** présenté côte à côte sur S11. Démontre que le cabinet maîtrise à la fois l'outil entreprise (GitGuardian) et l'outil dev open source (TruffleHog).
+- **Justification** : Réponse implicite à une objection probable du COMEX (« vous prenez quoi ? »). Le cabinet montre qu'il choisit selon le contexte client, pas par dogme.
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-046 — Variante démo Q&A (drill-down)
+- **Décision** : Préparer un **deuxième repo piégé** avec un token GCP enfoui dans 5 commits (Vs. AWS plat dans le repo principal). Activable seulement si question jury sur « est-ce que ça marche aussi sur des cas plus tordus ? ».
+- **Justification** : Réponse vivante > réponse verbale. Effet décuplé si déclenché.
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
 
 ## DEC-011 — Entreprise fictive
 - **Décision** : Doctolib
