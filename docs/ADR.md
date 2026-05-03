@@ -73,6 +73,22 @@
 - **Date** : 2026-05-03
 - **Statut** : ✅ Validée
 
+## DEC-049 — Tokens de démo au format strict pseudo-aléatoire
+- **Décision** : Les tokens piégés des repos `demo/demo-leak-repo` et `demo/demo-leak-deep` sont des **chaînes pseudo-aléatoires respectant strictement le format AWS / GCP** mais n'existant dans aucun système réel. Commande TruffleHog : `--no-verification` obligatoire pour afficher les détections en mode unverified.
+- **Tokens utilisés** : AWS `AKIA2QXMGJW7FZK4LRTH` + secret 40 chars base64 random ; GCP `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`.
+- **Découverte critique pendant les tests** : les tentatives précédentes ont échoué silencieusement — d'abord avec un préfixe `FAKE_` qui cassait le pattern strict, puis avec les exemples canoniques d'AWS (`AKIAIOSFODNN7EXAMPLE`) et Google qui sont **dans les deny lists anti-faux-positifs** de tous les détecteurs. Sans ce fix, la démo aurait affiché `0 secrets found` devant le jury.
+- **Validation** : dry-run effectué le 2026-05-04 00:14 → TruffleHog 3.95.2 détecte le token AWS en 25 ms (`Found unverified result`) et le token GCP en 25 ms (classifié `GoogleGeminiAPIKey`).
+- **Date** : 2026-05-04
+- **Statut** : ✅ Validée
+
+## DEC-050 — PDF backup local + protocole de répétition chronométrée
+- **Décision** : Pour réduire le risque jour J, **deux artefacts opérationnels supplémentaires** :
+  - `slides/Pilotage_SI_Doctolib_v1.pdf` — export PDF du deck Canva exporté via MCP `export-design`, persisté localement (~9.3 MB). Ouvrable depuis n'importe quel téléphone si Canva tombe.
+  - `slides/REPETITION_TIMER.md` — script de répétition chronométrée minute par minute (cibles cumulées, transitions explicites, plan B en cas de crash démo, ordre de coupe en cas de dépassement).
+- **Justification** : la soutenance est dans <12h. Toute redondance qui réduit le stress vaut le coût marginal.
+- **Date** : 2026-05-04
+- **Statut** : ✅ Validée
+
 ## DEC-011 — Entreprise fictive
 - **Décision** : Doctolib
 - **Justification** : Brainstorm 27/03 déjà autour, secteur santé = enjeux maximaux (HDS + RGPD + ISO 27001), public connu.
