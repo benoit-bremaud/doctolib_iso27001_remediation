@@ -89,6 +89,16 @@
 - **Date** : 2026-05-04
 - **Statut** : ✅ Validée
 
+## DEC-051 — Visibilité repo GitHub : public (exception assumée à Private-First)
+- **Décision** : Le repo `github.com/benoit-bremaud/doctolib_iso27001_remediation` est **public**, en exception assumée à la règle « Private-First » de `~/.claude/CLAUDE.md`.
+- **Justification** : exercice école, contenu purement pédagogique (stratégie cabinet conseil fictif sur Doctolib fictif), aucune donnée sensible réelle. Bénéfice secondaire : portfolio public pour Benoît + partage possible avec d'autres groupes M1.
+- **Risque résiduel évalué** :
+  - Faux tokens AWS/GCP de démo (`AKIA2QXMGJW7FZK4LRTH` etc.) : **format-valide mais pseudo-random, n'existent dans aucun système réel**. GitHub Secret Scanning peut alerter dessus → marquer « Used in tests » dans le dashboard Security pour résoudre.
+  - Aucune secret réel, aucune donnée client réelle, aucune dépendance industrielle dans le repo.
+- **Action de suivi** : vérifier après push https://github.com/benoit-bremaud/doctolib_iso27001_remediation/security et acquitter les alertes Secret Scanning si elles apparaissent.
+- **Date** : 2026-05-04
+- **Statut** : ✅ Validée
+
 ## DEC-011 — Entreprise fictive
 - **Décision** : Doctolib
 - **Justification** : Brainstorm 27/03 déjà autour, secteur santé = enjeux maximaux (HDS + RGPD + ISO 27001), public connu.
