@@ -23,7 +23,7 @@ Scénario avant-vente : un cabinet de conseil DSI/cybersécurité est mandaté p
 
 ## Structure du dépôt
 
-- `docs/` — synthèse, ADR (journal des décisions), plan de présentation, scripts oraux
-- `slides/` — exports Canva (PDF/images)
-- `demo/` — éléments de démo live
+- `docs/` — synthèse, ADR (44+ décisions tracées), liste KPI N1/N2, plan détaillé 20 slides, anticipation Q&A jury, historique de session
+- `slides/` — exports Canva (PDF/images), à générer
+- `demo/` — démo live secret scanning S11.5 : `SETUP.md` (install + commandes + backup) et `setup-repos.sh` (génère les deux repos piégés AWS + GCP)
 - `assets/` — images, schémas, captures

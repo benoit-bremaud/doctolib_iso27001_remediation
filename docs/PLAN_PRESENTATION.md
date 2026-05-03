@@ -258,7 +258,7 @@ Si dépassement : sacrifier slide 14 (axes 4-5) ou slide 16 (drill-down) en prio
 
 ## 🎙️ Tips oral
 
-- **Regard public** : ne jamais tourner le dos à l'auditoire (cours p.??)
+- **Regard public** : ne jamais tourner le dos à l'auditoire (recommandation orale du prof, transcript 27/03)
 - **Position latérale** : se tenir sur le côté de l'écran, pas devant
 - **Alternance parole/silence** : laisser respirer
 - **Transition entre actes** : phrase de passage (« Je passe la parole à Catarina pour le diagnostic »)

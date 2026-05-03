@@ -75,8 +75,12 @@ Ce sont des **cibles de benchmark**, à ajuster avec le COMEX Doctolib lors du k
 
 ## 4️⃣ Sur les outils techniques
 
-### Q11. Pourquoi GitGuardian et pas TruffleHog ou Gitleaks ?
-**Réponse cadrée** : Tous trois sont mentionnés dans la slide outils Axe 1 (DEC-040). GitGuardian est SaaS managé avec une interface produit aboutie. TruffleHog et Gitleaks sont open source, gratuits, mais demandent plus d'intégration. **Ce sont des exemples non prescriptifs** (DEC-037) : le choix final reposera sur un appel d'offres avec le RSSI Doctolib.
+### Q11. Pourquoi GitGuardian *et* TruffleHog dans votre stratégie — vous ne tranchez pas ?
+**Réponse cadrée** : C'est volontaire (DEC-045). Les deux outils répondent à des besoins distincts qui se cumulent :
+- **GitGuardian** = plateforme SaaS managée, dashboard COMEX-friendly, alerting industrialisé. Utilisée pour la gouvernance et le reporting (les screenshots de la slide S11 viennent de chez eux).
+- **TruffleHog** = outil CLI open source, intégrable en hook git local, scan d'historique profond. Utilisée par les développeurs au quotidien (et c'est l'outil qu'on a choisi pour la démo live S11.5 — pas de dépendance réseau, déterministe).
+
+Choisir les deux montre qu'un cabinet conseil n'impose pas un fournisseur, il assemble la chaîne d'outils pertinente. Gitleaks reste une alternative crédible — non retenue uniquement parce que TruffleHog couvre déjà notre besoin CLI.
 
 ### Q12. Wazuh open source vs Splunk commercial ?
 **Réponse cadrée** : Wazuh est cité par M. Tancovich dans son cours (transcript magistral 27/03) comme une option open source crédible. Splunk est commercial et plus puissant en analytics. Pour Doctolib, Wazuh permet un démarrage rapide (license-free) ; Splunk peut prendre le relais sur les volumes élevés. Décision RSSI.
@@ -150,6 +154,8 @@ Donc J+365 est l'**horizon réaliste minimum** pour une recertification après u
 ### Q22. Si un autre token apparaît demain sur le dark web, votre TdB le détecte ?
 **Réponse cadrée** : Oui, indirectement via KPI 1.1 « secrets en clair détectés » + sondes monitoring dark web. Le KPI N2 1.N2.3 « couverture du secret scanning » couvre la prévention. La détection externe (dark web crawler) est un service complémentaire à intégrer dans la roadmap V3 long terme.
 
+> 🎬 **Trigger démo drill-down (DEC-046)** : si la question pousse vers le « concrètement, comment vous le détectez quand le token est planqué ? », P3 enchaîne avec la **variante TruffleHog sur le repo `demo-leak-deep`** (token GCP enfoui dans 5 commits avec faux revert). Réponse vivante > réponse verbale.
+
 ### Q23. Votre formation cyber risque d'être du « cyber theatre » — comment garantir l'efficacité ?
 **Réponse cadrée** : Trois mécanismes :
 1. **KPI 5.1 mesurable** (taux clic phishing simulé en baisse)
@@ -164,6 +170,25 @@ Si après 6 mois le KPI 5.1 ne baisse pas, on remet en cause le programme.
 ### Q25. DORA metrics — pourquoi en cybersécurité ?
 **Réponse cadrée** : Les DORA metrics (Deployment Frequency, Lead Time, MTTR, Change Failure Rate) viennent du DevOps mais sont essentielles pour le **DevSecOps**. Plus la fréquence de déploiement est élevée et le lead time court, plus l'organisation peut **patcher rapidement** une vulnérabilité critique. C'est directement corrélé à la sécurité.
 **Source** : Google Cloud State of DevOps Report (annuel).
+
+---
+
+## 9️⃣ Sur la démo live (S11.5)
+
+### Q26. Pourquoi avoir choisi de faire une démo live ? Vos slides ne suffisaient pas ?
+**Réponse cadrée** : Trois raisons. (1) **Rigueur** — montrer un outil qui tourne, c'est la preuve que la stratégie n'est pas que du PowerPoint. (2) **Pédagogie** — une démo de 60 secondes vaut mieux que trois bullet points sur la détection de secrets. (3) **Cohérence narrative** — l'incident Doctolib étant une fuite de tokens, montrer en direct comment on les détecte ferme la boucle Acte 2 → Acte 3.
+**Note** : la démo est doublée de screenshots GitGuardian dans la slide précédente (S11) — si l'outil plante, la preuve visuelle reste affichée et on enchaîne sans rupture (DEC-009 v3).
+
+### Q27. Que démontre concrètement votre démo ?
+**Réponse cadrée** : Trois choses en 60 secondes :
+1. Un repo Git contient un secret AWS commité 4 commits en arrière (cas Doctolib avant remédiation).
+2. Une commande TruffleHog scanne l'historique complet et détecte le secret en quelques secondes.
+3. La sortie identifie le commit, l'auteur, le fichier, la ligne et le type de secret — directement actionnable par l'équipe sécurité.
+
+C'est exactement ce qui aurait permis à Doctolib de détecter la fuite **avant** que le pentest ISO 27001 ne la révèle.
+
+### Q28. Et si le secret est planqué dans un revert ou enfoui dans 10 commits ?
+**Réponse cadrée** : Excellente question. *(P3 lance la variante drill-down DEC-046 sur `demo-leak-deep`)* Voici un repo où un token GCP a été commité, puis « corrigé » par un revert qui n'efface pas l'historique, puis noyé sous 5 commits de cleanup. TruffleHog scanne tout l'historique, pas juste HEAD — il retrouve le secret malgré le faux revert. C'est le scénario typique des fuites silencieuses qui dorment dans les repos pendant des mois.
 
 ---
 

@@ -24,7 +24,7 @@
 | Public cible fictif | COMEX Doctolib (DG, DSI, RSSI, DAF, DPO) |
 | Périmètre SI | Chaîne CI/CD + production + sécurité |
 | Référentiels obligatoires | ISO 27001, HDS, RGPD, ITIL |
-| Méthodes du cours mentionnées | PDCA, CQQCOQP, ISO/IEC 27005, EBIOS / MEHARI |
+| Méthodes du cours mentionnées | PDCA, CQQCOQP, ISO/IEC 27005, EBIOS / MEHARI, méthode 6 étapes du tableau de bord (p.54-55), 10 commandements (p.88), devise EFFICACITÉ–SIMPLICITÉ–PERFORMANCE (p.89), OPEX/CAPEX (p.86), ITIL (p.46-47) |
 | Niveau technique | Technique mais accessible + démo très technique |
 | Élément déclencheur | Pentest annuel ISO 27001 → tokens prod découverts sur dark web |
 | Structure storytelling | 3 actes (Avant / Pendant / Après crise) |
@@ -89,4 +89,4 @@
 | Respect du temps | 1 | 🔵 Chronométrer, viser 4-5 min/personne |
 | **TOTAL** | **20** | **Cible : 18-20** |
 
-**Bonus implicite** : démo live bien faite (Wazuh, SonarQube, secret scanning, IA…).
+**Bonus implicite activé** : démo live de secret scanning insérée en S11.5 — TruffleHog en local sur repo piégé, doublé de screenshots GitGuardian dans S11 comme filet visuel (DEC-009 v3, DEC-045). Variante drill-down préparée pour Q&A (DEC-046). Setup détaillé : `demo/SETUP.md`.
