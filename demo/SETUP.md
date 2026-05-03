@@ -55,14 +55,25 @@ cd demo/demo-leak-repo
 trufflehog git file://. --no-update --no-verification
 ```
 
-Sortie attendue : ligne rouge "Found verified result" (ou similaire) avec :
+> **Important** : `--no-verification` est obligatoire. Sans lui, TruffleHog tente de valider les credentials auprès d'AWS/GCP et n'affiche que les "verified" — comme nos tokens de démo sont des pseudo-aléatoires (jamais provisionnés), la vérification échoue et **rien n'est affiché**. Avec `--no-verification`, les détections format-valides apparaissent en "unverified".
 
-- type de secret détecté (AWS)
-- commit hash + auteur + date
-- chemin du fichier + ligne
-- valeur du secret tronquée
+**Sortie réelle observée** (exemple ci-dessous) :
 
-Durée : 3-5 secondes.
+```
+Found unverified result 🐷🔑❓
+Detector Type: AWS
+Decoder Type: PLAIN
+Raw result: AKIA2QXMGJW7FZK4LRTH
+Resource_type: Access key
+Account: 723123588542
+Commit: <sha>
+Email: Cabinet Conseil Demo <demo@cabinet-conseil.local>
+File: config/aws.yaml
+Line: 3
+Timestamp: 2026-05-03 22:14:04 +0000
+```
+
+Durée : ~25 ms. Affichage stable et reproductible.
 
 ### Variante Q&A (drill-down si question)
 

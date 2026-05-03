@@ -6,10 +6,14 @@ set -euo pipefail
 DEMO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DEMO_DIR"
 
-# Marqueurs FAKE_ explicites pour éviter toute confusion avec de vrais secrets
-FAKE_AWS_KEY="AKIAFAKEDOCTOLIBDEMO"
-FAKE_AWS_SECRET="FAKE_wJalrXUtnFEMIK7MDENGbPxRfiCYEXAMPLEKEY"
-FAKE_GCP_KEY='FAKE_AIzaSyA1B2C3D4E5F6G7H8I9J0KaLbMcNdOePfQg'
+# Tokens FORMAT-valides mais pseudo-aleatoires (jamais provisionnes nulle part).
+# Necessaires car TruffleHog filtre les exemples officiels (AKIAIOSFODNN7EXAMPLE etc)
+# via sa deny list anti-faux-positifs. Ces strings ressemblent a de vrais secrets,
+# matchent les patterns AWS/GCP, mais retourneront 'unverified' a la verification API.
+# Aucun risque de securite : ces credentials n'existent dans aucun systeme.
+AWS_EXAMPLE_KEY="AKIA2QXMGJW7FZK4LRTH"
+AWS_EXAMPLE_SECRET="JK8mN3pQ7rS2tV5wX9yA1bC4dE6fG0hI2jK5lM7n"
+GCP_EXAMPLE_KEY='AIzaSyB7c4mPq2X9zT8nKwL3hY6vRdF1aJ5oH0sM'
 
 build_repo_aws() {
   local repo="demo-leak-repo"
@@ -48,8 +52,8 @@ EOF
   cat > config/aws.yaml <<EOF
 aws:
   region: eu-west-3
-  access_key_id: ${FAKE_AWS_KEY}
-  secret_access_key: ${FAKE_AWS_SECRET}
+  access_key_id: ${AWS_EXAMPLE_KEY}
+  secret_access_key: ${AWS_EXAMPLE_SECRET}
   bucket: doctolib-medical-records-prod
 EOF
   git add config/aws.yaml && git commit -q -m "chore(infra): add aws prod credentials for s3 access"
@@ -82,7 +86,7 @@ EOF
 
   # Commit piégé enfoui (n°3)
   cat > src/gcp_client.py <<EOF
-GCP_API_KEY = "${FAKE_GCP_KEY}"
+GCP_API_KEY = "${GCP_EXAMPLE_KEY}"
 
 def get_geocoding(address):
     return f"https://maps.googleapis.com/api/geocode?key={GCP_API_KEY}"
