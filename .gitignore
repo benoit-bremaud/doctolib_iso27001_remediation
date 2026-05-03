@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+*.tmp
+*.swp
+.env
+.env.local
+.idea/
+.vscode/
+node_modules/
+__pycache__/
+*.pyc
+vev_analyse_valeur_si/
