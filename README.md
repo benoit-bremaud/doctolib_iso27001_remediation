@@ -23,7 +23,13 @@ Scénario avant-vente : un cabinet de conseil DSI/cybersécurité est mandaté p
 
 ## Structure du dépôt
 
-- `docs/` — synthèse, ADR (44+ décisions tracées), liste KPI N1/N2, plan détaillé 20 slides, anticipation Q&A jury, historique de session
-- `slides/` — exports Canva (PDF/images), à générer
+- `docs/` — synthèse, ADR (48 décisions tracées), liste KPI N1/N2, plan détaillé 21 slides, anticipation Q&A jury (28 questions), historique de session
+- `slides/` — `PRESENTER_NOTES.md` (notes orales par slide à coller dans Canva), `RETOUCHES_CANVA.md` (checklist priorisée des retouches manuelles), `REPARTITION_ROLES.md` (mapping P1/P2/P3/P4 + checklists individuelles)
 - `demo/` — démo live secret scanning S11.5 : `SETUP.md` (install + commandes + backup) et `setup-repos.sh` (génère les deux repos piégés AWS + GCP)
 - `assets/` — images, schémas, captures
+
+## Deck Canva
+
+Deck éditable matérialisé via MCP Canva (DEC-047) : https://www.canva.com/d/vT6CJJ5zyEDt2e5
+
+21 slides en 4 actes. Retouches résiduelles documentées dans `slides/RETOUCHES_CANVA.md`.

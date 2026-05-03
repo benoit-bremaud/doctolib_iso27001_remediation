@@ -254,3 +254,91 @@ Quand on rouvre ce dossier (probablement le 04/05 matin avec l'équipe ou en sol
 ---
 
 *Document généré pendant la session du 03/05/2026 par Claude Opus 4.7 en collaboration avec Benoît BREMAUD.*
+
+---
+
+## 🔁 Suite de session — soir du 03/05/2026 (handoff workspace)
+
+> Reprise après bascule vers un nouveau workspace. Cette section couvre les chantiers complétés en soirée : démo live, relecture finale, génération Canva.
+
+### 1. Décision démo live (DEC-009 v3 + DEC-045 + DEC-046)
+
+**Tension initiale** : DEC-009 v2 prévoyait un backup vidéo. Le commanditaire indique ne pas être à l'aise avec la production vidéo → bascule sur une stratégie sans vidéo.
+
+**Décision finale (hybride A+C)** :
+
+- **Démo principale en S11.5** (juste après l'axe Sécurité S11) — TruffleHog en local sur un repo de démo piégé contenant un faux token AWS. ~75 sec.
+- **Filet visuel** : screenshots GitGuardian intégrés à S11 — si la démo plante, P3 dit « on a vu le résultat sur les screenshots » et enchaîne sur S12 sans rupture.
+- **Variante Q&A drill-down** (DEC-046) : 2e repo piégé `demo-leak-deep` avec un token GCP enfoui dans 5 commits + faux revert. Activable seulement si question pointue type Q22/Q28.
+- **Pilote** : P3 (continuité Acte 3, pas de passage de témoin micro/clavier).
+
+**Artefacts livrés** :
+- `demo/SETUP.md` — install TruffleHog + commandes + procédure backup
+- `demo/setup-repos.sh` — script de génération automatique des deux repos piégés (5 + 8 commits, tokens marqués `FAKE_`)
+- Slide S11.5 ajoutée au plan + timing recalibré (Acte 3 passe à 6'30)
+
+**Action manuelle requise ce soir** : `bash demo/setup-repos.sh` après installation de TruffleHog (commande dans `demo/SETUP.md`).
+
+### 2. Relecture finale (corrections de cohérence)
+
+7 incohérences détectées et corrigées :
+- QA_JURY Q11 reformulée pour aligner avec DEC-045 (les deux outils, pas l'un OU l'autre)
+- QA_JURY Q22 enrichie avec trigger drill-down DEC-046
+- QA_JURY Q26 à Q28 ajoutées (3 questions dédiées à la démo)
+- SYNTHESE table méthodes du cours étendue (6 étapes + 10 commandements + devise + OPEX/CAPEX + ITIL)
+- SYNTHESE bonus implicite aligné DEC-009 v3
+- PLAN tip oral « cours p.?? » comblé (transcript 27/03)
+- README mention `demo/` détaillée
+
+### 3. Génération du deck Canva (DEC-047 + DEC-048)
+
+**Approche retenue** : nouveau design from scratch via MCP Canva `generate-design`. Le Canva existant de la collègue (`DAHIobehZq4` « Stratégie Digitale », 13 pages) couvrait 30% du périmètre, avec des restes de template `borcelle / centre hospitalier` non purgés et un sommaire hôpital générique hors-sujet.
+
+**Workflow réalisé** :
+1. OAuth MCP Canva (déjà autorisé sur autre projet → session partagée)
+2. Inspection du Canva existant (`get-design-content`) → verdict refonte
+3. `list-brand-kits` → vide (pas de brand kit Doctolib préconfiguré)
+4. `generate-design` en mode `comprehensive` avec brief blindé (~1500 mots) → 4 candidats produits
+5. Choix candidat **B** (21 slides pile, style préféré)
+6. `create-design-from-candidate` → design `DAHIpQu7ME4` matérialisé
+7. Audit slide-par-slide via `get-design-content` + `get-presenter-notes`
+
+**Lien deck éditable** : https://www.canva.com/d/vT6CJJ5zyEDt2e5
+
+**Verdict audit** :
+- ✅ Structure 4 actes respectée
+- 🔴 3 slides critiques à compléter manuellement : S16 (maquette dashboard, cœur du sujet), S20 (10 commandements, flatterie élégante), S21 (template lorem ipsum à purger)
+- 🟡 ~10 slides à étoffer (S3, S4, S6, S7, S8, S10, S14, S17, S18)
+- ❌ Presenter notes vides sur les 21 slides (API d'écriture non exposée par MCP)
+
+**3 livrables résiduels produits dans `slides/`** pour piloter la finalisation manuelle :
+- `PRESENTER_NOTES.md` — 21 notes orales détaillées prêtes à coller dans Canva (~10 min copy-paste)
+- `RETOUCHES_CANVA.md` — checklist priorisée 🔴/🟡/🟢 (estimation min 55 min, recommandé 2h)
+- `REPARTITION_ROLES.md` — mapping P1/P2/P3/P4 + checklists individuelles + protocole répétition chronométrée
+
+### 4. État final du livrable au 04/05 matin
+
+| Livrable | Statut | Localisation |
+|---|---|---|
+| Cadrage stratégique | ✅ Bouclé | `docs/SYNTHESE.md` |
+| 48 décisions ADR | ✅ Tracées | `docs/ADR.md` |
+| Liste KPI N1+N2 | ✅ Validée | `docs/KPI_LIST.md` |
+| Plan détaillé 21 slides | ✅ Rédigé | `docs/PLAN_PRESENTATION.md` |
+| Q&A jury 28 questions | ✅ Préparé | `docs/QA_JURY.md` |
+| Setup démo TruffleHog | ✅ Documenté | `demo/SETUP.md` + `demo/setup-repos.sh` |
+| Deck Canva (squelette 21 slides) | ✅ Matérialisé | https://www.canva.com/d/vT6CJJ5zyEDt2e5 |
+| Notes orales par slide | ✅ Rédigées | `slides/PRESENTER_NOTES.md` |
+| Checklist retouches Canva | ✅ Priorisée | `slides/RETOUCHES_CANVA.md` |
+| Mapping rôles P1/P2/P3/P4 | ✅ Documenté | `slides/REPARTITION_ROLES.md` |
+
+### 5. Reste à faire le 04/05 matin (équipe)
+
+1. **TruffleHog** : installation + `bash demo/setup-repos.sh` + dry-run de la démo S11.5
+2. **Canva retouches** : checklist `slides/RETOUCHES_CANVA.md` — priorité 🔴 obligatoire (S16, S20, S21)
+3. **Notes orales** : copy-paste des 21 blocs de `slides/PRESENTER_NOTES.md` dans les Speaker Notes Canva
+4. **Mapping rôles** : valider le P1/P2/P3/P4 selon profils et préférences de l'équipe (`slides/REPARTITION_ROLES.md`)
+5. **Répétition chronométrée** end-to-end avec démo live S12
+
+---
+
+*Section ajoutée pendant la suite de session du soir 03/05/2026.*

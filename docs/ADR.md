@@ -55,6 +55,24 @@
 - **Date** : 2026-05-03
 - **Statut** : ✅ Validée
 
+## DEC-047 — Deck Canva matérialisé (variante B)
+- **Décision** : Génération du deck via **MCP Canva `generate-design` en mode `comprehensive`** sur un brief blindé (21 slides, 4 actes, palette bleu Doctolib + accents rouges crise). 4 candidats retournés ; matérialisation du **candidat B** (`dg-b9d132af-c273-420d-a222-5260e8879518`, 21 slides pile poil, style préféré du commanditaire).
+- **Design ID** : `DAHIpQu7ME4`
+- **Lien d'édition** : https://www.canva.com/d/vT6CJJ5zyEDt2e5
+- **Job de génération** : `81c3aa68-6564-4540-8ed8-aeba697dc63b`
+- **Abandonné** : reprise du Canva existant de la collègue (design `DAHIobehZq4`, « Stratégie Digitale », 13 pages) — 30% de couverture, restes de template `borcelle / centre hospitalier` non purgés, lorem ipsum « Dr. Pierre Chapelle 1956 », sommaire hôpital générique hors-sujet. Verdict : refonte plus longue qu'une nouvelle génération.
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
+## DEC-048 — Livrables résiduels manuels documentés
+- **Décision** : Le générateur Canva ayant produit la **structure générale fidèle au brief** mais **3 slides critiques à compléter manuellement** (S16 maquette dashboard, S20 10 commandements, S21 template lorem ipsum à purger) plus ~10 slides à étoffer, et l'API ne permettant pas l'écriture des presenter notes via MCP, **trois fichiers de livrables résiduels sont produits** dans `slides/` pour piloter la finalisation manuelle :
+  - `slides/PRESENTER_NOTES.md` — 21 notes orales détaillées prêtes à coller dans Canva (~10 min copy-paste)
+  - `slides/RETOUCHES_CANVA.md` — checklist priorisée 🔴/🟡/🟢 des retouches (estimation min 55 min, recommandé 2h)
+  - `slides/REPARTITION_ROLES.md` — mapping P1/P2/P3/P4 + checklist par personne + protocole répétition chronométrée
+- **Justification** : transparence sur les limites de la génération automatique + handoff opérationnel pour l'équipe demain matin. Évite que les retouches soient improvisées.
+- **Date** : 2026-05-03
+- **Statut** : ✅ Validée
+
 ## DEC-011 — Entreprise fictive
 - **Décision** : Doctolib
 - **Justification** : Brainstorm 27/03 déjà autour, secteur santé = enjeux maximaux (HDS + RGPD + ISO 27001), public connu.
