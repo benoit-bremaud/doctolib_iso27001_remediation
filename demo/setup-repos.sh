@@ -38,7 +38,8 @@ app.listen(8080);
 EOF
   git add . && git commit -q -m "feat(api): add health endpoint"
 
-  cat > tests/health.test.js <<'EOF' 2>/dev/null || mkdir -p tests && cat > tests/health.test.js <<'EOF'
+  mkdir -p tests
+  cat > tests/health.test.js <<'EOF'
 test('health returns ok', () => { expect(true).toBe(true); });
 EOF
   git add . && git commit -q -m "test(api): add health endpoint smoke test"
