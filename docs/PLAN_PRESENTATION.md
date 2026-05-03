@@ -32,6 +32,7 @@
 ## 🟦 ACTE 1 — AVANT LA CRISE (P1, 5 min)
 
 ### Slide 1 — Cover
+
 - **Titre** : « Pilotage SI de crise : remédiation et reconquête ISO 27001 chez Doctolib »
 - **Sous-titre** : Stratégie d'avant-vente — Cabinet de conseil DSI/cybersécurité
 - **Auteurs** : BOUFFARD PICARD Clément · BREMAUD Benoît · GIANOLA Thibaut · MARQUES Catarina
@@ -39,12 +40,14 @@
 - **Visuel** : palette Doctolib (bleu #0070dd) + accent rouge crise
 
 ### Slide 2 — Phrase pivot
+
 - **Titre** : « Une crise, trois objectifs, un cabinet »
 - **Contenu** : reprise de la phrase pivot du dossier
 - **Visuel** : 3 icônes (Sortir / Reconquérir / Pérenniser) + logo cabinet fictif
 - **Source** : Diagnostic d'avant-vente cabinet conseil
 
 ### Slide 3 — Doctolib & enjeux santé
+
 - **Titre** : « Doctolib : un acteur critique de la santé numérique »
 - **Bullets** :
   - 80M+ patients en Europe, 300k+ professionnels de santé
@@ -54,6 +57,7 @@
 - **Référentiel cité** : RGPD, HDS
 
 ### Slide 4 — État DSI Doctolib AVANT la crise
+
 - **Titre** : « Une DSI mature en apparence, fragile en réalité »
 - **Bullets** :
   - Déploiements SSH manuels sur VM, scripts non versionnés
@@ -68,6 +72,7 @@
 ## 🟧 ACTE 2 — PENDANT LA CRISE (P2, 5 min)
 
 ### Slide 5 — Le déclencheur
+
 - **Titre** : « 8h00 — un mail change tout »
 - **Hook narratif** : mise en situation
 - **Bullets** :
@@ -77,18 +82,21 @@
 - **Visuel** : capture d'écran fictive d'un mail + notification dark web
 
 ### Slide 6 — Diagnostic CQQCOQP (méthode Tancovich p.8)
+
 - **Titre** : « CQQCOQP — Que s'est-il passé ? »
 - **Tableau** : Quoi / Qui / Où / Quand / Comment / Combien / Pourquoi
 - **Réponse cas Doctolib** : token API admin commité en clair → indexé par scrapers IA → revendu sur forums dark web → exploité ?
 - **Référentiel cité** : **CQQCOQP — méthode du cours**
 
 ### Slide 7 — Cartographie des risques (grille ISO/IEC 27005, cours p.22)
+
 - **Titre** : « Une non-conformité majeure — gravité 7/8 »
 - **Visuel central** : grille 5×5 probabilité × gravité (cours p.22 reproduite)
 - **Position du risque** : probabilité « moyenne » × gravité « très élevée » → **6/8** (= refus de certif)
 - **Référentiel cité** : **Grille ISO/IEC 27005 du cours**
 
 ### Slide 8 — Conséquences en cascade
+
 - **Titre** : « De l'incident à la perte de confiance »
 - **Bullets** :
   - 🔴 Perte de la certification ISO 27001 (renouvellement refusé)
@@ -104,11 +112,13 @@
 ## 🟨 ACTE 3 — APRÈS : NOTRE STRATÉGIE DE REMÉDIATION (P3, 5 min)
 
 ### Slide 9 — Notre démarche méthodologique
+
 - **Titre** : « Notre démarche : PDCA + méthode des 6 étapes »
 - **Visuel** : Roue de Deming (cours p.30) + tableau des 6 étapes (cours p.54-55) côte à côte
 - **Références citées** : **PDCA / Roue de Deming + méthodologie 6 étapes du cours Pilotage SI**
 
 ### Slide 10 — 5 axes + roadmap 3 vagues
+
 - **Titre** : « Notre stratégie : 5 axes, 3 vagues »
 - **Visuel** :
   - 5 axes en hexagones (Sécurité / CI/CD / Conformité / Gouvernance / Compétences)
@@ -116,6 +126,7 @@
 - **Lien direct** avec les KPI du tableau de bord présenté en Acte 4
 
 ### Slide 11 — Axe 1 Sécurité (avec écosystème outils)
+
 - **Titre** : « Axe 1 — Sécurité & gestion des risques »
 - **Livrable phare** : Playbook fuite de secrets + rotation Vault
 - **Écosystème outils** (présentés comme exemples du marché, non prescriptif) :
@@ -129,6 +140,7 @@
 - **Transition oral** : « Pour vous montrer ce que ça donne en pratique, on vous fait tourner un secret scanner en direct. »
 
 ### Slide 11.5 — 🔴 LIVE — Secret scanning en action (démo)
+
 - **Format** : pas de slide visuelle classique → bascule sur **terminal plein écran**
 - **Outil** : TruffleHog (installé localement, repo de démo dans `demo/demo-leak-repo/`)
 - **Commande exécutée à l'écran** : `trufflehog git file://./demo-leak-repo --no-update`
@@ -141,6 +153,7 @@
 - **Transition sortie** : « Détection en quelques secondes, alerte poussée dans le SIEM. On industrialise ça avec la CI/CD →» → S12
 
 ### Slide 12 — Axe 2 Industrialisation CI/CD (avec écosystème outils)
+
 - **Titre** : « Axe 2 — Industrialisation CI/CD »
 - **Livrable phare** : Pipelines GitHub Actions avec quality gate bloquant
 - **Écosystème outils** :
@@ -150,6 +163,7 @@
 - **Référentiel cité** : DORA metrics, OWASP
 
 ### Slide 13 — Axe 3 Conformité (avec écosystème outils)
+
 - **Titre** : « Axe 3 — Conformité réglementaire »
 - **Livrable phare** : Plan ISO 27001 + dossier HDS + registre RGPD
 - **Écosystème outils** :
@@ -158,6 +172,7 @@
 - **Référentiels cités** : **ISO 27001 + HDS + RGPD**, recommandations CNIL
 
 ### Slide 14 — Axes 4 & 5 (Gouvernance + Compétences)
+
 - **Titre** : « Axes 4 & 5 — Pilotage et culture »
 - **Bloc Gouvernance** :
   - Tableau de bord stratégique (présenté en Acte 4)
@@ -174,6 +189,7 @@
 ## 🟩 ACTE 4 — LE PILOTAGE (P4, 5 min)
 
 ### Slide 15 — Le tableau de bord stratégique — vue COMEX (N1)
+
 - **Titre** : « Notre tableau de bord stratégique — Niveau 1 (COMEX) »
 - **Visuel central** : maquette du dashboard avec les **10 KPI N1** (5 axes × 2 KPI)
   - Cartes KPI + jauges + sparklines + codes couleur 🟢🟠🔴
@@ -182,11 +198,13 @@
 - **Référentiel** : méthode 6 étapes Tancovich p.55, Gartner BI standards
 
 ### Slide 16 — Drill-down Niveau 2 (vue DSI/RSSI)
+
 - **Titre** : « Niveau 2 — drill-down tactique pour la DSI »
 - **Visuel** : exemple détaillé sur l'**Axe 1 Sécurité** (3 KPI N2 : vulnérabilités CVSS≥9, délai rotation secrets, couverture scan)
 - **Mention** : 15 KPI N2 au total, structure identique sur les 4 autres axes
 
 ### Slide 17 — Gouvernance 3 niveaux
+
 - **Titre** : « Une gouvernance pour piloter dans la durée »
 - **Visuel** : pyramide 3 niveaux
   - 🟦 Stratégique (COMEX) — trimestriel — N1
@@ -195,6 +213,7 @@
 - **Référentiel cité** : **ITIL gouvernance des services**
 
 ### Slide 18 — Coûts + ROI + coût de la non-conformité
+
 - **Titre** : « L'investissement à la mesure de l'enjeu »
 - **Tableau** :
   - **Investissement annuel par axe** (fourchettes, total ~500k-1.2M€/an)
@@ -206,6 +225,7 @@
 - **Référentiel cité** : OPEX/CAPEX cours p.86, IBM CoBR, RGPD art. 83
 
 ### Slide 19 — Conclusion : nos 10 principes directeurs
+
 - **Titre** : « Notre engagement — 10 principes pour piloter dans la durée »
 - **Reprise (adaptée à Doctolib) des 10 commandements du cours p.88** :
   1. Du temps pour la sécurité, on dégagera
@@ -222,6 +242,7 @@
 - **Référentiel cité** : **directement la conclusion du cours Tancovich**
 
 ### Slide 20 — Merci + Q&A
+
 - **Titre** : « Merci. Vos questions ? »
 - **Visuel** : groupe de l'équipe (4 noms) + crédits
 - **Mention** : « Méthodologie inspirée du cours Pilotage de la Stratégie SI — Ivan Tancovich · Tanco & Co · Skyprotect.com · Chepakee »
