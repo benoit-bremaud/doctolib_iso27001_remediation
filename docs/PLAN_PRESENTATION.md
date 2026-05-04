@@ -1,7 +1,7 @@
 # Plan détaillé de présentation — 4 mai 2026
 
 > **20 minutes (4 × 5 min/personne) + 5-15 min de Q&A**
-> 20 slides au total, ~1 min par slide en moyenne
+> 21 slides au total (numérotation Canva 1-21, alignée avec deck matérialisé), ~1 min par slide en moyenne
 
 ---
 
@@ -12,7 +12,7 @@
 | 🟦 **Acte 1** | AVANT la crise — État de l'art Doctolib | S1 → S4 | P1 | 5 min |
 | 🟧 **Acte 2** | PENDANT la crise — Diagnostic | S5 → S8 | P2 | 5 min |
 | 🟨 **Acte 3** | APRÈS — Notre stratégie de remédiation | S9 → S14 | P3 | 5 min |
-| 🟩 **Acte 4** | LE PILOTAGE — Tableau de bord & gouvernance | S15 → S20 | P4 | 5 min |
+| 🟩 **Acte 4** | LE PILOTAGE — Tableau de bord & gouvernance | S16 → S21 | P4 | 5 min |
 
 ---
 
@@ -90,7 +90,7 @@
 
 ### Slide 7 — Cartographie des risques (grille ISO/IEC 27005, cours p.22)
 
-- **Titre** : « Une non-conformité majeure — gravité 7/8 »
+- **Titre** : « Une non-conformité majeure — gravité 6/8 »
 - **Visuel central** : grille 5×5 probabilité × gravité (cours p.22 reproduite)
 - **Position du risque** : probabilité « moyenne » × gravité « très élevée » → **6/8** (= refus de certif)
 - **Référentiel cité** : **Grille ISO/IEC 27005 du cours**
@@ -130,7 +130,7 @@
 - **Titre** : « Axe 1 — Sécurité & gestion des risques »
 - **Livrable phare** : Playbook fuite de secrets + rotation Vault
 - **Écosystème outils** (présentés comme exemples du marché, non prescriptif) :
-  - Secret scanning : **GitGuardian** (screenshots intégrés, voir ci-dessous), **TruffleHog** (démo live S11.5)
+  - Secret scanning : **GitGuardian** (screenshots intégrés, voir ci-dessous), **TruffleHog** (démo live S12)
   - Vault : HashiCorp Vault, AWS Secrets Manager
   - SIEM : Wazuh (cité par le prof, transcript 27/03), Splunk
 - **Visuels intégrés** :
@@ -139,20 +139,20 @@
 - **Référentiel cité** : Méthodes ANSSI, **EBIOS / MEHARI** (cours p.21)
 - **Transition oral** : « Pour vous montrer ce que ça donne en pratique, on vous fait tourner un secret scanner en direct. »
 
-### Slide 11.5 — 🔴 LIVE — Secret scanning en action (démo)
+### Slide 12 — 🔴 LIVE — Secret scanning en action (démo)
 
 - **Format** : pas de slide visuelle classique → bascule sur **terminal plein écran**
 - **Outil** : TruffleHog (installé localement, repo de démo dans `demo/demo-leak-repo/`)
-- **Commande exécutée à l'écran** : `trufflehog git file://./demo-leak-repo --no-update`
+- **Commande exécutée à l'écran** : `trufflehog git file://./demo-leak-repo --no-update --no-verification`
 - **Scénario** : repo piégé contenant un faux token AWS commité 4 commits en arrière → détection immédiate, sortie colorée, identification du commit + ligne + secret
 - **Durée cible** : 60-90 sec
 - **Pilote** : P3 (continuité Acte 3)
-- **Backup en cas de crash** : screenshots GitGuardian S11 servent de preuve visuelle. P3 dit « on a vu le résultat, on enchaîne sur l'industrialisation » et passe directement à S12.
+- **Backup en cas de crash** : screenshots GitGuardian S11 servent de preuve visuelle. P3 dit « on a vu le résultat, on enchaîne sur l'industrialisation » et passe directement à S13.
 - **Variante Q&A** (DEC-046) : 2e repo `demo/demo-leak-deep/` avec token GCP enfoui dans 5 commits, à activer si question pointue sur la détection de secrets historiques.
 - **Référentiel cité** : OWASP Secrets Management Cheat Sheet, ANSSI guide d'hygiène secrets
-- **Transition sortie** : « Détection en quelques secondes, alerte poussée dans le SIEM. On industrialise ça avec la CI/CD →» → S12
+- **Transition sortie** : « Détection en quelques secondes, alerte poussée dans le SIEM. On industrialise ça avec la CI/CD →» → S13
 
-### Slide 12 — Axe 2 Industrialisation CI/CD (avec écosystème outils)
+### Slide 13 — Axe 2 Industrialisation CI/CD (avec écosystème outils)
 
 - **Titre** : « Axe 2 — Industrialisation CI/CD »
 - **Livrable phare** : Pipelines GitHub Actions avec quality gate bloquant
@@ -162,7 +162,7 @@
   - DAST : OWASP ZAP, Burp Suite
 - **Référentiel cité** : DORA metrics, OWASP
 
-### Slide 13 — Axe 3 Conformité (avec écosystème outils)
+### Slide 14 — Axe 3 Conformité (avec écosystème outils)
 
 - **Titre** : « Axe 3 — Conformité réglementaire »
 - **Livrable phare** : Plan ISO 27001 + dossier HDS + registre RGPD
@@ -171,7 +171,7 @@
   - Documentation : Confluence + templates ANSSI
 - **Référentiels cités** : **ISO 27001 + HDS + RGPD**, recommandations CNIL
 
-### Slide 14 — Axes 4 & 5 (Gouvernance + Compétences)
+### Slide 15 — Axes 4 & 5 (Gouvernance + Compétences)
 
 - **Titre** : « Axes 4 & 5 — Pilotage et culture »
 - **Bloc Gouvernance** :
@@ -188,7 +188,7 @@
 
 ## 🟩 ACTE 4 — LE PILOTAGE (P4, 5 min)
 
-### Slide 15 — Le tableau de bord stratégique — vue COMEX (N1)
+### Slide 16 — Le tableau de bord stratégique — vue COMEX (N1)
 
 - **Titre** : « Notre tableau de bord stratégique — Niveau 1 (COMEX) »
 - **Visuel central** : maquette du dashboard avec les **10 KPI N1** (5 axes × 2 KPI)
@@ -197,13 +197,13 @@
 - **Argumentaire oral** : « chaque KPI répond à une préoccupation d'un membre du COMEX »
 - **Référentiel** : méthode 6 étapes Tancovich p.55, Gartner BI standards
 
-### Slide 16 — Drill-down Niveau 2 (vue DSI/RSSI)
+### Slide 17 — Drill-down Niveau 2 (vue DSI/RSSI)
 
 - **Titre** : « Niveau 2 — drill-down tactique pour la DSI »
 - **Visuel** : exemple détaillé sur l'**Axe 1 Sécurité** (3 KPI N2 : vulnérabilités CVSS≥9, délai rotation secrets, couverture scan)
 - **Mention** : 15 KPI N2 au total, structure identique sur les 4 autres axes
 
-### Slide 17 — Gouvernance 3 niveaux
+### Slide 18 — Gouvernance 3 niveaux
 
 - **Titre** : « Une gouvernance pour piloter dans la durée »
 - **Visuel** : pyramide 3 niveaux
@@ -212,7 +212,7 @@
   - 🟧 Opérationnel (RSSI + équipes) — hebdomadaire — N2
 - **Référentiel cité** : **ITIL gouvernance des services**
 
-### Slide 18 — Coûts + ROI + coût de la non-conformité
+### Slide 19 — Coûts + ROI + coût de la non-conformité
 
 - **Titre** : « L'investissement à la mesure de l'enjeu »
 - **Tableau** :
@@ -224,7 +224,7 @@
     - Coût d'une fuite : ~4M€ (rapport IBM Cost of Data Breach)
 - **Référentiel cité** : OPEX/CAPEX cours p.86, IBM CoBR, RGPD art. 83
 
-### Slide 19 — Conclusion : nos 10 principes directeurs
+### Slide 20 — Conclusion : nos 10 principes directeurs
 
 - **Titre** : « Notre engagement — 10 principes pour piloter dans la durée »
 - **Reprise (adaptée à Doctolib) des 10 commandements du cours p.88** :
@@ -241,7 +241,7 @@
 - **Devise de fermeture** : **« EFFICACITÉ — SIMPLICITÉ — PERFORMANCE »** (cours p.89)
 - **Référentiel cité** : **directement la conclusion du cours Tancovich**
 
-### Slide 20 — Merci + Q&A
+### Slide 21 — Merci + Q&A
 
 - **Titre** : « Merci. Vos questions ? »
 - **Visuel** : groupe de l'équipe (4 noms) + crédits
@@ -267,13 +267,13 @@
 |---|---|---|
 | Acte 1 | 4'30 | ± 30 sec |
 | Acte 2 | 4'30 | ± 30 sec |
-| Acte 3 | 6'30 (6 slides + démo S11.5 ~75s) | ± 30 sec |
+| Acte 3 | 6'30 (7 slides incluant démo S12 ~75s) | ± 30 sec |
 | Acte 4 | 4'30 (6 slides) | ± 30 sec |
 | **TOTAL** | **20'00** | **± 1 min** |
 
-Si dépassement : sacrifier slide 14 (axes 4-5) ou slide 16 (drill-down) en priorité.
+Si dépassement : sacrifier slide 15 (axes 4-5) ou slide 17 (drill-down) en priorité.
 
-**Note démo S11.5** : si la démo dépasse 90 sec ou plante, sortie immédiate via screenshots GitGuardian (cf. `demo/SETUP.md` backup).
+**Note démo S12** : si la démo dépasse 90 sec ou plante, sortie immédiate via screenshots GitGuardian (cf. `demo/SETUP.md` backup).
 
 ---
 
@@ -292,7 +292,7 @@ Si dépassement : sacrifier slide 14 (axes 4-5) ou slide 16 (drill-down) en prio
 | Critère | Pts | Stratégie déployée |
 |---|---|---|
 | Choix du sujet | 3 | Doctolib + ISO 27001 + storytelling de crise = pertinent et sérieux |
-| Support de présentation | 5 | 20 slides Canva pro + maquette dashboard + visuels riches |
+| Support de présentation | 5 | 21 slides Canva pro + maquette dashboard + visuels riches |
 | Maîtrise du sujet | 5 | Référentiels cours cités explicitement (PDCA, CQQCOQP, ISO 27005, EBIOS, ITIL, OPEX/CAPEX, 10 commandements) |
 | Communication orale | 3 | Répétitions chronométrées + tips oral + storytelling 3 actes |
 | Q&A | 3 | 5 slides bonus en réserve + équipe complémentaire |

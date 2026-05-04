@@ -1,6 +1,6 @@
-# Démo live S11.5 — Setup
+# Démo live S12 — Setup
 
-> Démo de secret scanning avec TruffleHog (open source) pour la slide 11.5.
+> Démo de secret scanning avec TruffleHog (open source) pour la slide 12.
 > Référence ADR : DEC-009 v3, DEC-045, DEC-046.
 
 ---
@@ -38,16 +38,16 @@ Le script crée :
 
 | Dossier | Scénario | Usage |
 |---------|----------|-------|
-| `demo-leak-repo/` | Faux token AWS commité 4 commits en arrière, en clair dans `config/aws.yaml` | **Démo principale S11.5** |
+| `demo-leak-repo/` | Faux token AWS commité 4 commits en arrière, en clair dans `config/aws.yaml` | **Démo principale S12** |
 | `demo-leak-deep/` | Faux token GCP enfoui dans 5 commits avec un revert intermédiaire et des commits de bruit | **Variante Q&A** (DEC-046) |
 
-Les tokens sont **fictifs et clairement marqués `FAKE_`** pour éviter toute confusion avec de vrais credentials.
+Les tokens sont des **chaînes pseudo-aléatoires au format strict AWS / GCP** mais n'existant dans aucun système réel (cf. DEC-049). Le préfixe `FAKE_` initialement prévu a été retiré car il cassait les patterns stricts des détecteurs et empêchait la détection — paradoxalement, pour qu'un secret-scanner détecte un faux token, le faux token doit ressembler à un vrai.
 
 ---
 
 ## Commandes démo (à mémoriser)
 
-### Démo principale (S11.5)
+### Démo principale (S12)
 
 ```bash
 # Terminal plein écran, police taille 18+

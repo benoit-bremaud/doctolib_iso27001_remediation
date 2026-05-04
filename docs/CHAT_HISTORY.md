@@ -66,7 +66,7 @@ Cette formulation :
 | Stratégie | Flatterie élégante prof | DEC-039 |
 | V5 | Structure du tableau de bord | (intégrée dans plan) |
 | V6 | Outils, coûts, gouvernance, compétences | DEC-040 à DEC-043 |
-| Plan | Plan détaillé 20 slides | DEC-044 |
+| Plan | Plan détaillé 21 slides | DEC-044 |
 
 ### Outils utilisés pendant la session
 - **AskUserQuestion** (Claude Code) : pour structurer les choix par options classées
@@ -90,10 +90,10 @@ doctolib_iso27001_remediation/
 ├── .gitignore
 ├── docs/
 │   ├── SYNTHESE.md                    # Cadre global du dossier
-│   ├── ADR.md                         # 44 décisions ADR tracées
+│   ├── ADR.md                         # 47 décisions ADR tracées
 │   ├── KPI_LIST.md                    # 10 KPI N1 + 15 KPI N2
-│   ├── PLAN_PRESENTATION.md           # Plan détaillé 20 slides
-│   ├── QA_JURY.md                     # 25 questions probables + réponses cadrées
+│   ├── PLAN_PRESENTATION.md           # Plan détaillé 21 slides
+│   ├── QA_JURY.md                     # 28 questions probables + réponses cadrées
 │   └── CHAT_HISTORY.md                # Ce document
 ├── slides/                            # (vide, pour exports Canva)
 ├── demo/                              # (vide, pour démo live le cas échéant)
@@ -102,7 +102,7 @@ doctolib_iso27001_remediation/
 
 ---
 
-## 📊 Synthèse des décisions stratégiques (44 ADR)
+## 📊 Synthèse des décisions stratégiques (47 ADR)
 
 ### Cadrage et identité du projet
 - **DEC-001 v2** : Sujet « Pilotage SI de crise Doctolib »
@@ -148,7 +148,7 @@ doctolib_iso27001_remediation/
 - **DEC-038** : Cibles présentées comme benchmarks cabinet
 
 ### Plan de présentation
-- **DEC-044** : 20 slides en 4 actes, 5 min/personne (cf. PLAN_PRESENTATION.md)
+- **DEC-044** : 21 slides en 4 actes, 5 min/personne (cf. PLAN_PRESENTATION.md)
 
 ---
 
@@ -156,22 +156,23 @@ doctolib_iso27001_remediation/
 
 Cf. `docs/PLAN_PRESENTATION.md` pour le détail.
 
-**Structure** : 20 slides en 4 actes
+**Structure** : 21 slides en 4 actes (numérotation Canva 1-21)
 - Acte 1 (P1, 5 min) : AVANT la crise — État de l'art Doctolib (S1-S4)
 - Acte 2 (P2, 5 min) : PENDANT la crise — Diagnostic (S5-S8)
-- Acte 3 (P3, 5 min) : APRÈS — Stratégie de remédiation (S9-S14)
-- Acte 4 (P4, 5 min) : PILOTAGE — Tableau de bord & gouvernance (S15-S20)
+- Acte 3 (P3, 5 min) : APRÈS — Stratégie de remédiation (S9-S15, incluant la démo live S12)
+- Acte 4 (P4, 5 min) : PILOTAGE — Tableau de bord & gouvernance (S16-S21)
 
 **Slides clés** :
 - S6 : Diagnostic CQQCOQP (cours Tancovich p.8)
 - S7 : Cartographie risques ISO/IEC 27005 (cours p.22)
 - S9 : Démarche PDCA + 6 étapes (cours p.30 + p.54-55)
-- S15 : **Maquette tableau de bord N1** (10 KPI cartes + jauges)
-- S19 : 10 commandements adaptés à Doctolib (cours p.88) + devise EFFICACITÉ-SIMPLICITÉ-PERFORMANCE (p.89)
+- S12 : Démo live secret scanning TruffleHog
+- S16 : **Maquette tableau de bord N1** (10 KPI cartes + jauges)
+- S20 : 10 commandements adaptés à Doctolib (cours p.88) + devise EFFICACITÉ-SIMPLICITÉ-PERFORMANCE (p.89)
 
 ---
 
-## 🛡️ Préparation Q&A (25 questions anticipées)
+## 🛡️ Préparation Q&A (28 questions anticipées)
 
 Cf. `docs/QA_JURY.md` pour le détail.
 
@@ -184,6 +185,7 @@ Cf. `docs/QA_JURY.md` pour le détail.
 - Conformité (Q17-Q18)
 - Gouvernance (Q19-Q20)
 - Pièges et questions ouvertes (Q21-Q25)
+- Démo live secret scanning (Q26-Q28)
 
 **Phrases magiques** et **règles de communication** documentées en fin de fichier.
 
@@ -194,10 +196,10 @@ Cf. `docs/QA_JURY.md` pour le détail.
 | Livrable | Statut | Localisation |
 |---|---|---|
 | Cadrage stratégique | ✅ Bouclé | `docs/SYNTHESE.md` |
-| 44 décisions ADR | ✅ Tracées | `docs/ADR.md` |
+| 47 décisions ADR | ✅ Tracées | `docs/ADR.md` |
 | Liste KPI N1+N2 | ✅ Validée | `docs/KPI_LIST.md` |
-| Plan détaillé 20 slides | ✅ Rédigé | `docs/PLAN_PRESENTATION.md` |
-| Q&A jury 25 questions | ✅ Préparé | `docs/QA_JURY.md` |
+| Plan détaillé 21 slides | ✅ Rédigé | `docs/PLAN_PRESENTATION.md` |
+| Q&A jury 28 questions | ✅ Préparé | `docs/QA_JURY.md` |
 | Repo Git initial | ✅ 5 commits | `.git/` |
 
 ### À faire avant la soutenance
@@ -215,14 +217,14 @@ Cf. `docs/QA_JURY.md` pour le détail.
 | Critère | Points | Notre stratégie |
 |---|---|---|
 | Choix du sujet | 3 | Doctolib + ISO 27001 = sujet sérieux et pertinent |
-| Support de présentation | 5 | 20 slides Canva pro + maquette dashboard détaillée |
+| Support de présentation | 5 | 21 slides Canva pro + maquette dashboard détaillée |
 | Maîtrise du sujet (oral) | 5 | Référentiels cours cités explicitement (PDCA, CQQCOQP, ISO 27005, EBIOS, ITIL, OPEX/CAPEX, 10 commandements) |
 | Communication orale | 3 | Répétitions chronométrées + tips oral (regard public, position latérale) |
-| Q&A | 3 | 5 slides bonus en réserve + 25 réponses cadrées préparées |
+| Q&A | 3 | 5 slides bonus en réserve + 28 réponses cadrées préparées |
 | Respect du temps | 1 | Chronomètre, 4-5 min/personne, fallback documenté |
 
 ### Bonus implicite (transcript prof)
-- 🎁 Démo live bien faite (à trancher)
+- 🎁 Démo live S12 validée (DEC-009 v3) — TruffleHog en local, doublé de screenshots GitGuardian sur S11
 - 🎁 Flatterie élégante : 10 commandements + devise + Tanco/Skyprotect/Chepakee cités
 
 ---
@@ -231,11 +233,11 @@ Cf. `docs/QA_JURY.md` pour le détail.
 
 1. **Réorientation stratégique** au début : on a évité le piège du « tableau de bord pur » qui aurait perdu tout le travail du brainstorm 27/03.
 2. **5 axes alignés sur les 8 objectifs pédagogiques du cours** : on a explicitement cherché à cocher chaque case du programme.
-3. **44 décisions ADR tracées** : tout est défendable, rien n'est arbitraire.
+3. **47 décisions ADR tracées** : tout est défendable, rien n'est arbitraire.
 4. **Audit sourcing transparent** : on distingue clairement ce qui vient du cours, du brainstorm équipe, et des référentiels industrie.
 5. **Storytelling 3 actes** : structure narrative qui capte l'auditoire (mise en situation « 8h00, un mail change tout »).
 6. **Flatterie tactique mais sincère** : reprise des 10 commandements et de la devise du prof comme conclusion. Pas de la flagornerie : on s'approprie le cadre.
-7. **Q&A pré-mâchée** : 25 questions probables + 25 réponses cadrées + 5 slides bonus en réserve.
+7. **Q&A pré-mâchée** : 28 questions probables + 28 réponses cadrées + 5 slides bonus en réserve.
 8. **Démo bonus** : laissée en option pour ne pas se mettre en risque, mais ouverte si l'équipe a 1h ce soir.
 
 ---
@@ -267,15 +269,15 @@ Quand on rouvre ce dossier (probablement le 04/05 matin avec l'équipe ou en sol
 
 **Décision finale (hybride A+C)** :
 
-- **Démo principale en S11.5** (juste après l'axe Sécurité S11) — TruffleHog en local sur un repo de démo piégé contenant un faux token AWS. ~75 sec.
+- **Démo principale en S12** (juste après l'axe Sécurité S11) — TruffleHog en local sur un repo de démo piégé contenant un faux token AWS. ~75 sec.
 - **Filet visuel** : screenshots GitGuardian intégrés à S11 — si la démo plante, P3 dit « on a vu le résultat sur les screenshots » et enchaîne sur S12 sans rupture.
 - **Variante Q&A drill-down** (DEC-046) : 2e repo piégé `demo-leak-deep` avec un token GCP enfoui dans 5 commits + faux revert. Activable seulement si question pointue type Q22/Q28.
 - **Pilote** : P3 (continuité Acte 3, pas de passage de témoin micro/clavier).
 
 **Artefacts livrés** :
 - `demo/SETUP.md` — install TruffleHog + commandes + procédure backup
-- `demo/setup-repos.sh` — script de génération automatique des deux repos piégés (5 + 8 commits, tokens marqués `FAKE_`)
-- Slide S11.5 ajoutée au plan + timing recalibré (Acte 3 passe à 6'30)
+- `demo/setup-repos.sh` — script de génération automatique des deux repos piégés (5 + 8 commits, tokens AWS/GCP au format strict mais pseudo-aléatoires — cf. DEC-049, le préfixe `FAKE_` initialement prévu a été retiré car il cassait la détection)
+- Slide S12 ajoutée au plan + timing recalibré (Acte 3 passe à 6'30)
 
 **Action manuelle requise ce soir** : `bash demo/setup-repos.sh` après installation de TruffleHog (commande dans `demo/SETUP.md`).
 
@@ -321,7 +323,7 @@ Quand on rouvre ce dossier (probablement le 04/05 matin avec l'équipe ou en sol
 | Livrable | Statut | Localisation |
 |---|---|---|
 | Cadrage stratégique | ✅ Bouclé | `docs/SYNTHESE.md` |
-| 48 décisions ADR | ✅ Tracées | `docs/ADR.md` |
+| 47 décisions ADR | ✅ Tracées | `docs/ADR.md` |
 | Liste KPI N1+N2 | ✅ Validée | `docs/KPI_LIST.md` |
 | Plan détaillé 21 slides | ✅ Rédigé | `docs/PLAN_PRESENTATION.md` |
 | Q&A jury 28 questions | ✅ Préparé | `docs/QA_JURY.md` |
@@ -333,7 +335,7 @@ Quand on rouvre ce dossier (probablement le 04/05 matin avec l'équipe ou en sol
 
 ### 5. Reste à faire le 04/05 matin (équipe)
 
-1. **TruffleHog** : installation + `bash demo/setup-repos.sh` + dry-run de la démo S11.5
+1. **TruffleHog** : installation + `bash demo/setup-repos.sh` + dry-run de la démo S12
 2. **Canva retouches** : checklist `slides/RETOUCHES_CANVA.md` — priorité 🔴 obligatoire (S16, S20, S21)
 3. **Notes orales** : copy-paste des 21 blocs de `slides/PRESENTER_NOTES.md` dans les Speaker Notes Canva
 4. **Mapping rôles** : valider le P1/P2/P3/P4 selon profils et préférences de l'équipe (`slides/REPARTITION_ROLES.md`)

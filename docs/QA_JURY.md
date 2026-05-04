@@ -1,7 +1,7 @@
 # Préparation Q&A jury — anticipation des questions
 
 > **Q&A : 5 à 15 minutes** après la présentation. Coefficient 3 / 20 dans la grille de notation.
-> Stratégie : anticiper 25 questions + réponses cadrées + qui répond.
+> Stratégie : anticiper 28 questions + réponses cadrées + qui répond.
 >
 > 💡 **Règle d'or** : si on ne sait pas, on dit « C'est une excellente question — le cabinet pourrait préciser après analyse approfondie ». Mieux que d'inventer.
 
@@ -62,7 +62,7 @@
 Ce sont des **cibles de benchmark**, à ajuster avec le COMEX Doctolib lors du kickoff.
 
 ### Q8. KPI 1.1 « 0 secret en clair » — réaliste ?
-**Réponse cadrée** : C'est l'objectif **post-J+30**. À J+30, on a fait une rotation complète (DEC-001 brainstorm 27/03), donc tout secret en clair est volontairement révoqué. Le KPI mesure la persistance d'oubli, pas l'absence absolue. La dérogation visuelle 🟢 = 0 strict garantit qu'aucune complaisance n'est tolérée.
+**Réponse cadrée** : C'est l'objectif **post-J+30**. À J+30, on a fait une rotation complète des secrets (livrable phare Axe 1 — DEC-027), donc tout secret en clair est volontairement révoqué. Le KPI mesure la persistance d'oubli, pas l'absence absolue. La dérogation visuelle 🟢 = 0 strict garantit qu'aucune complaisance n'est tolérée.
 
 ### Q9. MTTR < 4h en J+365 — pourquoi pas 1h ?
 **Réponse cadrée** : 4h correspond aux SLA Premium des SIEM commerciaux (Wazuh, Splunk) avec une équipe SOC entrainée. Descendre à 1h demanderait un SOC 24/7 internalisé — ROI non démontrable pour Doctolib à ce stade. C'est une discussion ouverte avec le RSSI.
@@ -78,7 +78,7 @@ Ce sont des **cibles de benchmark**, à ajuster avec le COMEX Doctolib lors du k
 ### Q11. Pourquoi GitGuardian *et* TruffleHog dans votre stratégie — vous ne tranchez pas ?
 **Réponse cadrée** : C'est volontaire (DEC-045). Les deux outils répondent à des besoins distincts qui se cumulent :
 - **GitGuardian** = plateforme SaaS managée, dashboard COMEX-friendly, alerting industrialisé. Utilisée pour la gouvernance et le reporting (les screenshots de la slide S11 viennent de chez eux).
-- **TruffleHog** = outil CLI open source, intégrable en hook git local, scan d'historique profond. Utilisée par les développeurs au quotidien (et c'est l'outil qu'on a choisi pour la démo live S11.5 — pas de dépendance réseau, déterministe).
+- **TruffleHog** = outil CLI open source, intégrable en hook git local, scan d'historique profond. Utilisée par les développeurs au quotidien (et c'est l'outil qu'on a choisi pour la démo live S12 — pas de dépendance réseau, déterministe).
 
 Choisir les deux montre qu'un cabinet conseil n'impose pas un fournisseur, il assemble la chaîne d'outils pertinente. Gitleaks reste une alternative crédible — non retenue uniquement parce que TruffleHog couvre déjà notre besoin CLI.
 
@@ -139,7 +139,7 @@ Donc J+365 est l'**horizon réaliste minimum** pour une recertification après u
 **Source** : Cours Tancovich p.46-47, ITIL v4 Foundation.
 
 ### Q20. COMEX trimestriel suffisant en sortie de crise ?
-**Réponse cadrée** : Trimestriel pour le COMEX en **régime de croisière**. En **phase de crise (J0-J90)**, on prévoit un comité COMEX **mensuel** (DEC-022 roadmap 3 vagues). C'est documenté en slide 17. Le rythme se normalise après la recertification.
+**Réponse cadrée** : Trimestriel pour le COMEX en **régime de croisière**. En **phase de crise (J0-J90)**, on prévoit un comité COMEX **mensuel** (DEC-022 roadmap 3 vagues). C'est documenté en slide 18. Le rythme se normalise après la recertification.
 
 ---
 
@@ -173,7 +173,7 @@ Si après 6 mois le KPI 5.1 ne baisse pas, on remet en cause le programme.
 
 ---
 
-## 9️⃣ Sur la démo live (S11.5)
+## 9️⃣ Sur la démo live (S12)
 
 ### Q26. Pourquoi avoir choisi de faire une démo live ? Vos slides ne suffisaient pas ?
 **Réponse cadrée** : Trois raisons. (1) **Rigueur** — montrer un outil qui tourne, c'est la preuve que la stratégie n'est pas que du PowerPoint. (2) **Pédagogie** — une démo de 60 secondes vaut mieux que trois bullet points sur la détection de secrets. (3) **Cohérence narrative** — l'incident Doctolib étant une fuite de tokens, montrer en direct comment on les détecte ferme la boucle Acte 2 → Acte 3.

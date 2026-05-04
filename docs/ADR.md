@@ -32,14 +32,14 @@
 - **Statut** : ✅ Stratégie validée
 
 ## DEC-009 v3 — Démo live (décision finale)
-- **Décision** : Démo live de secret scanning insérée en **S11.5** (juste après l'axe Sécurité S11), 100% locale via **TruffleHog**, doublée de **screenshots GitGuardian** dans les slides comme filet visuel et preuve écosystème.
+- **Décision** : Démo live de secret scanning insérée en **S12** (juste après l'axe Sécurité S11), 100% locale via **TruffleHog**, doublée de **screenshots GitGuardian** dans les slides comme filet visuel et preuve écosystème.
 - **Outil principal** : TruffleHog (open source, scan local d'un repo piégé, pas de dépendance réseau).
 - **Outil illustratif** : GitGuardian — screenshots intégrés à S11 pour l'effet UI léché côté COMEX.
 - **Pilote** : P3 (continuité Acte 3, pas de passage de témoin micro/clavier).
 - **Variante Q&A** : drill-down préparé en réserve (token GCP enfoui dans 5 commits) si question pointue sur la détection.
 - **Backup en cas de crash** : screenshots déjà visibles, P3 dit « on a vu le résultat » et enchaîne S12. Aucune rupture narrative.
 - **Justification** : Hybride A+C maximise la surface bonus (démo garantie + variante en réserve), narrativement cohérent (cause-effet immédiat avec l'axe Sécurité), risque crash négligeable grâce au double filet visuel.
-- **Abandonné** : backup vidéo (le commanditaire n'est pas à l'aise avec la production vidéo, et le filet GitGuardian + position S11.5 rendent la vidéo redondante).
+- **Abandonné** : backup vidéo (le commanditaire n'est pas à l'aise avec la production vidéo, et le filet GitGuardian + position S12 rendent la vidéo redondante).
 - **Date** : 2026-05-03
 - **Statut** : ✅ Validée
 
@@ -289,6 +289,6 @@
 - **Statut** : ✅ Validée
 
 ## DEC-044 — Plan détaillé de présentation
-- **Décision** : 20 slides en 4 actes, 5 min/personne, voir docs/PLAN_PRESENTATION.md
+- **Décision** : 21 slides en 4 actes, 5 min/personne, voir docs/PLAN_PRESENTATION.md
 - **Date** : 2026-05-03
 - **Statut** : ✅ Validée par construction (à confirmer en relecture finale)

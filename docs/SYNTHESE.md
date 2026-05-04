@@ -89,4 +89,4 @@
 | Respect du temps | 1 | 🔵 Chronométrer, viser 4-5 min/personne |
 | **TOTAL** | **20** | **Cible : 18-20** |
 
-**Bonus implicite activé** : démo live de secret scanning insérée en S11.5 — TruffleHog en local sur repo piégé, doublé de screenshots GitGuardian dans S11 comme filet visuel (DEC-009 v3, DEC-045). Variante drill-down préparée pour Q&A (DEC-046). Setup détaillé : `demo/SETUP.md`.
+**Bonus implicite activé** : démo live de secret scanning insérée en S12 — TruffleHog en local sur repo piégé, doublé de screenshots GitGuardian dans S11 comme filet visuel (DEC-009 v3, DEC-045). Variante drill-down préparée pour Q&A (DEC-046). Setup détaillé : `demo/SETUP.md`.
